@@ -4,7 +4,7 @@
 
 Hi! I am **Niraj Singha**, a first-year student at Deshabandhu Bidyapith HS School. This is my project for IAIB 2026.
 
-- **Live app:** https://YOUR-LIVE-LINK-HERE
+- **Live app:** https://codespheretech146-hash.github.io/moneywise-/
 - **Video:** https://YOUR-VIDEO-LINK-HERE
 
 ## Why I made this
