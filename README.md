@@ -57,7 +57,7 @@ There are also alerts for the last 7 days (today and the 6 days before), for day
 
 | Home | Smart alerts and charts |
 |---|---|
-| ![Home screen with Penny and the savings jar](home.jpg) | ![Smart alerts and spending chart](screenshots/alerts.jpg) |
+| ![Home screen with Penny and the savings jar](home.jpg) | ![Smart alerts and spending chart](alerts.jpg) |
 
 | Add an entry | History |
 |---|---|
